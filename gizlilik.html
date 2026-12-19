@@ -28,6 +28,7 @@
     <li>Kullanıcının Telegram numarası ve adı, günlük mesaj sayısı ve ayar tercihleri.</li>
     <li>Kullanıcının bottan hatırlamasını istediği bilgiler ve hatırlatmalar.</li>
     <li>Bağlanan okul hesabındaki (IEULearn) ödev ve duyurular ile oturum bilgisi. Okul şifresi yalnızca giriş anında sunucudan geçer, saklanmaz.</li>
+    <li>Bağlanan OBS hesabındaki notlar, devamsızlıklar, ortalamalar ve duyuru başlıkları ile oturum bilgisi. Botun OBS'deki yetkisi yalnızca okumadır. OBS şifresi ve güvenlik kodu yalnızca giriş anında sunucudan geçer, saklanmaz.</li>
     <li>Bağlanan Google hesabının oturum anahtarı. Google şifresini görmez ve saklamaz.</li>
     <li>Botla yapılan yazışmalar. Bunlar, sorulan mail, etkinlik veya dosyaların özetlerini içerebilir.</li>
     <li>Aynı maili iki kez bildirmemek için görülen yeni maillerin konusu ve numarası.</li>
@@ -38,7 +39,7 @@
   <h2>Kimlerle paylaşır?</h2>
   <p>Veriler yalnızca botun çalışması için gereken hizmetlere gönderilir:</p>
   <ul>
-    <li><strong>Anthropic (Claude):</strong> Cevabı üretmek için yazılan mesajları, önceki yazışmaları, hatırlanan bilgileri, gönderilen fotoğrafları ve ilgili mail, etkinlik, ödev veya dosya metnini işler.</li>
+    <li><strong>Anthropic (Claude):</strong> Cevabı üretmek için yazılan mesajları, önceki yazışmaları, hatırlanan bilgileri, gönderilen fotoğrafları ve ilgili mail, etkinlik, ödev veya dosya metnini işler. OBS bağlıysa sorulan not, devamsızlık ve ortalama bilgileri ile sohbetteki OBS bildirimleri de buna dahildir.</li>
     <li><strong>Groq:</strong> Sesli mesajları yazıya çevirir. Claude cevap veremediğinde onun yerine geçer ve aynı bilgileri işler.</li>
     <li><strong>Telegram:</strong> Cevapları ve bildirimleri kullanıcıya iletir.</li>
     <li><strong>Tavily:</strong> İnternet araması gerektiğinde yalnızca arama sorgusunu veya okunacak sayfanın adresini alır.</li>
@@ -46,7 +47,7 @@
   <p>Bu hizmetler verileri kendi gizlilik politikalarına göre işler.</p>
 
   <h2>Veriler nasıl silinir?</h2>
-  <p>Yazışma geçmişi <code>/temizle</code>, hesap ve bütün kayıtlar <code>/hesabimisil</code> yazılarak silinir. Google erişimi <code>/bagla</code> sayfasından ya da <a href="https://myaccount.google.com/connections">Google hesabı bağlantıları</a> sayfasından istenildiği an kaldırılabilir.</p>
+  <p>Yazışma geçmişi <code>/temizle</code>, hesap ve bütün kayıtlar <code>/hesabimisil</code> yazılarak silinir. Okul hesabı bağlantıları ve onlardan gelen kayıtlar <code>/bagla</code> sayfasından kaldırılır; sohbete yazılmış bildirimler <code>/temizle</code> ile silinir. Google erişimi <code>/bagla</code> sayfasından ya da <a href="https://myaccount.google.com/connections">Google hesabı bağlantıları</a> sayfasından istenildiği an kaldırılabilir.</p>
 
   <h2>İletişim</h2>
   <p>Sorular için Google izin ekranında görünen destek e-postasına yazılabilir.</p>
@@ -57,8 +58,8 @@
     <p>RixyBot is a personal assistant used by its developer and people they invite. Last updated: 19 December 2026.</p>
     <p><strong>Data accessed.</strong> Linking a Google account is optional. If linked: Google Calendar lists and events (read, create, change, delete), Gmail messages (read, search, and send after the user approves), and Google Drive files (search and read only).</p>
     <p><strong>Use.</strong> Only to answer the user's questions, carry out the user's requests, and send daily summaries and important mail alerts. Data is not used for advertising, profiling or training AI models, and is not sold.</p>
-    <p><strong>Storage.</strong> The user's Telegram ID and name, daily message count, settings, saved facts and reminders, assignments and announcements from a linked school account (IEULearn) and its session (the password passes through the server only while signing in and is not stored), the Google access token, the conversation history (which may contain summaries of mail, events or files), the subject and ID of new mail already seen, and actions waiting for approval are stored on the developer's own server, in a separate folder for each user. Users cannot see each other's data. As the server administrator, the developer is technically able to access these records.</p>
-    <p><strong>Sharing.</strong> Messages, earlier conversation, remembered facts, photos and relevant mail, event, assignment or file text are processed by Anthropic (Claude) to generate answers, which are delivered through Telegram. Groq transcribes voice notes and processes the same data in place of Claude when Claude is unavailable. Tavily receives only web search queries or the address of a page to read. These services process data under their own privacy policies.</p>
+    <p><strong>Storage.</strong> The user's Telegram ID and name, daily message count, settings, saved facts and reminders, assignments and announcements from a linked school account (IEULearn) and its session (the password passes through the server only while signing in and is not stored), grades, absences, averages and announcement titles from a linked student information system account (OBS, read only) and its session (the password and security code are not stored), the Google access token, the conversation history (which may contain summaries of mail, events or files), the subject and ID of new mail already seen, and actions waiting for approval are stored on the developer's own server, in a separate folder for each user. Users cannot see each other's data. As the server administrator, the developer is technically able to access these records.</p>
+    <p><strong>Sharing.</strong> Messages, earlier conversation, remembered facts, photos and relevant mail, event, assignment, grade, absence or file text are processed by Anthropic (Claude) to generate answers, which are delivered through Telegram. Groq transcribes voice notes and processes the same data in place of Claude when Claude is unavailable. Tavily receives only web search queries or the address of a page to read. These services process data under their own privacy policies.</p>
     <p><strong>Deletion.</strong> The conversation history is deleted with <code>/temizle</code>, and the account with all its records with <code>/hesabimisil</code>. Access can be revoked at any time with <code>/bagla</code> or from <a href="https://myaccount.google.com/connections">Google Account connections</a>.</p>
     <p><strong>Limited Use.</strong> RixyBot's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
     <p><strong>Contact.</strong> Write to the support email shown on the Google consent screen.</p>
