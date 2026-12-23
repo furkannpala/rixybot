@@ -10,7 +10,7 @@
 <body>
 <main>
   <h1>Gizlilik politikası</h1>
-  <p class="giris">RixyBot, geliştiricisinin ve davet ettiği kişilerin kullandığı kişisel bir asistandır. Son güncelleme: 19 Aralık 2026. <a href="#english" lang="en">English</a></p>
+  <p class="giris">RixyBot, geliştiricisinin ve davet ettiği kişilerin kullandığı kişisel bir asistandır. Son güncelleme: 23 Aralık 2026. <a href="#english" lang="en">English</a></p>
 
   <h2>Hangi Google verilerine erişir?</h2>
   <p>Google hesabı bağlamak isteğe bağlıdır. Kullanıcı bağlarsa:</p>
@@ -21,7 +21,7 @@
   </ul>
 
   <h2>Bu verileri ne için kullanır?</h2>
-  <p>Yalnızca kullanıcının sorularını cevaplamak, istediği işleri yapmak ve günlük özet ile önemli mail bildirimlerini göndermek için. Reklam, profil çıkarma veya yapay zekâ modeli eğitme amacıyla kullanmaz. Veriler satılmaz.</p>
+  <p>Yalnızca kullanıcının sorularını cevaplamak, istediği işleri yapmak ve günlük özet ile yeni maillerin özetini bildirmek için. Reklam, profil çıkarma veya yapay zekâ modeli eğitme amacıyla kullanmaz. Veriler satılmaz.</p>
 
   <h2>Neleri saklar?</h2>
   <ul>
@@ -29,6 +29,7 @@
     <li>Kullanıcının bottan hatırlamasını istediği bilgiler ve hatırlatmalar.</li>
     <li>Bağlanan okul hesabındaki (IEULearn) ödevler, teslim durumları ve duyurular ile oturum bilgisi. Ödevin notu, geri bildirimi ve gönderilen dosyaların adları saklanmaz, yalnızca sorulduğunda okunur. Okul şifresi yalnızca giriş anında sunucudan geçer, saklanmaz.</li>
     <li>Bağlanan OBS hesabındaki notlar, devamsızlıklar, ortalamalar ve duyurular (ekleriyle) ile oturum bilgisi. Botun OBS'deki yetkisi yalnızca okumadır. OBS şifresi ve güvenlik kodu yalnızca giriş anında sunucudan geçer, saklanmaz.</li>
+    <li>Bağlanan okul mailinin (Zimbra) adresi ve kullanıcının oluşturduğu uygulama kodu. Kod, yeni maillere bakabilmek için saklanır; bağlantı kaldırılınca silinir, kullanıcı onu webmailden de iptal edebilir. EkoID şifresi istenmez. Bot okul mailini yalnızca okur. Maillerin kendisi saklanmaz.</li>
     <li>Bağlanan EkoFit hesabının oturum bilgisi. Oturumu açık tutmak için EkoFit sayfası düzenli aralıklarla açılır; seans ve randevu bilgisi saklanmaz, yalnızca sorulduğunda kullanılır. Bot, kullanıcı Telegram'da onaylamadan randevu almaz ve iptal etmez. Kullanıcının onayladığı "her gün şu saate al" kuralı (saat ve günler), kaldırılana kadar saklanır. Şifre yalnızca giriş anında sunucudan geçer, saklanmaz.</li>
     <li>Bağlanan Google hesabının oturum anahtarı. Google şifresini görmez ve saklamaz.</li>
     <li>Botla yapılan yazışmalar. Bunlar, sorulan mail, etkinlik veya dosyaların özetlerini içerebilir.</li>
@@ -40,7 +41,7 @@
   <h2>Kimlerle paylaşır?</h2>
   <p>Veriler yalnızca botun çalışması için gereken hizmetlere gönderilir:</p>
   <ul>
-    <li><strong>Anthropic (Claude):</strong> Cevabı üretmek için yazılan mesajları, önceki yazışmaları, hatırlanan bilgileri, gönderilen fotoğrafları ve ilgili mail, etkinlik, ödev (teslim durumu, notu ve geri bildirimi dahil) veya dosya metnini işler. OBS bağlıysa sorulan not, devamsızlık ve ortalama bilgileri ile sohbetteki OBS bildirimleri, EkoFit bağlıysa sorulan seans ve randevu bilgisi de buna dahildir.</li>
+    <li><strong>Anthropic (Claude):</strong> Cevabı üretmek için yazılan mesajları, önceki yazışmaları, hatırlanan bilgileri, gönderilen fotoğrafları ve ilgili mail, etkinlik, ödev (teslim durumu, notu ve geri bildirimi dahil) veya dosya metnini işler. Gmail veya okul maili bildirimleri açıksa yeni maillerin ve OBS bağlıysa yeni duyuruların metni, özetlenmek için kendiliğinden gönderilir. OBS bağlıysa sorulan not, devamsızlık ve ortalama bilgileri ile sohbetteki OBS bildirimleri, EkoFit bağlıysa sorulan seans ve randevu bilgisi de buna dahildir.</li>
     <li><strong>Groq:</strong> Sesli mesajları yazıya çevirir. Claude cevap veremediğinde onun yerine geçer ve aynı bilgileri işler.</li>
     <li><strong>Telegram:</strong> Cevapları ve bildirimleri kullanıcıya iletir.</li>
     <li><strong>Tavily:</strong> İnternet araması gerektiğinde yalnızca arama sorgusunu veya okunacak sayfanın adresini alır.</li>
@@ -56,11 +57,11 @@
   <hr>
   <section lang="en" id="english">
     <h2>Privacy policy in English</h2>
-    <p>RixyBot is a personal assistant used by its developer and people they invite. Last updated: 19 December 2026.</p>
+    <p>RixyBot is a personal assistant used by its developer and people they invite. Last updated: 23 December 2026.</p>
     <p><strong>Data accessed.</strong> Linking a Google account is optional. If linked: Google Calendar lists and events (read, create, change, delete), Gmail messages (read, search, and send after the user approves), and Google Drive files (search and read only).</p>
-    <p><strong>Use.</strong> Only to answer the user's questions, carry out the user's requests, and send daily summaries and important mail alerts. Data is not used for advertising, profiling or training AI models, and is not sold.</p>
-    <p><strong>Storage.</strong> The user's Telegram ID and name, daily message count, settings, saved facts and reminders, assignments, their submission status and announcements from a linked school account (IEULearn) and its session (the password passes through the server only while signing in and is not stored), grades, absences, averages and announcements (with attachments) from a linked student information system account (OBS, read only) and its session (the password and security code are not stored), the session of a linked EkoFit gym account (the password is not stored; bookings are made or cancelled only after the user approves them in Telegram; an approved daily booking rule, its time and days, is kept until removed), the Google access token, the conversation history (which may contain summaries of mail, events or files), the subject and ID of new mail already seen, and actions waiting for approval are stored on the developer's own server, in a separate folder for each user. Users cannot see each other's data. As the server administrator, the developer is technically able to access these records.</p>
-    <p><strong>Sharing.</strong> Messages, earlier conversation, remembered facts, photos and relevant mail, event, assignment (including its submission status, grade and feedback), grade, absence, gym session or file text are processed by Anthropic (Claude) to generate answers, which are delivered through Telegram. Groq transcribes voice notes and processes the same data in place of Claude when Claude is unavailable. Tavily receives only web search queries or the address of a page to read. These services process data under their own privacy policies.</p>
+    <p><strong>Use.</strong> Only to answer the user's questions, carry out the user's requests, and send daily summaries and summaries of new mail. Data is not used for advertising, profiling or training AI models, and is not sold.</p>
+    <p><strong>Storage.</strong> The user's Telegram ID and name, daily message count, settings, saved facts and reminders, assignments, their submission status and announcements from a linked school account (IEULearn) and its session (the password passes through the server only while signing in and is not stored), grades, absences, averages and announcements (with attachments) from a linked student information system account (OBS, read only) and its session (the password and security code are not stored), the address and app passcode of a linked school mailbox (Zimbra, read only; the passcode is needed to check for new mail, is deleted when the mailbox is unlinked and can be revoked by the user in webmail; the school password is never asked for and messages are not stored), the session of a linked EkoFit gym account (the password is not stored; bookings are made or cancelled only after the user approves them in Telegram; an approved daily booking rule, its time and days, is kept until removed), the Google access token, the conversation history (which may contain summaries of mail, events or files), the subject and ID of new mail already seen, and actions waiting for approval are stored on the developer's own server, in a separate folder for each user. Users cannot see each other's data. As the server administrator, the developer is technically able to access these records.</p>
+    <p><strong>Sharing.</strong> Messages, earlier conversation, remembered facts, photos and relevant mail, event, assignment (including its submission status, grade and feedback), grade, absence, gym session or file text are processed by Anthropic (Claude) to generate answers, which are delivered through Telegram. When mail alerts or OBS are enabled, the text of new mail and new announcements is sent automatically to be summarized. Groq transcribes voice notes and processes the same data in place of Claude when Claude is unavailable. Tavily receives only web search queries or the address of a page to read. These services process data under their own privacy policies.</p>
     <p><strong>Deletion.</strong> The conversation history is deleted with <code>/temizle</code>, and the account with all its records with <code>/hesabimisil</code>. Access can be revoked at any time with <code>/bagla</code> or from <a href="https://myaccount.google.com/connections">Google Account connections</a>.</p>
     <p><strong>Limited Use.</strong> RixyBot's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
     <p><strong>Contact.</strong> Write to the support email shown on the Google consent screen.</p>
